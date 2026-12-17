@@ -12,9 +12,9 @@ jobs:
           distribution: 'temurin'
           java-version: '25'
       - name: Build plugin JAR with Maven
-        run: mvn -B package
+        run: mvn -B -f "$(find . -name pom.xml -print -quit)" package
       - name: Upload BrutalBoxSwieta JAR
         uses: actions/upload-artifact@v4
         with:
           name: BrutalBoxSwieta-1.0.0.jar
-          path: target/BrutalBoxSwieta-*.jar
+          path: "**/target/BrutalBoxSwieta-*.jar"
