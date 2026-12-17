@@ -1,0 +1,77 @@
+# Konfiguracja BrutalGuard (Anti-Cheat + Anti-Bot + Discord) dla serwera BrutalBox (Paper 26.4)
+staff-permission: "brutalbox.staff"
+alert-prefix: "[BrutalGuard]"
+staff-alerts-enabled: true
+console-logging: true
+tempban-minutes: 30
+
+discord:
+  enabled: false
+  webhook-url: ""
+  bot-username: "BrutalGuard"
+  role-ping-id: ""
+  send-on-cheat-alert: true
+  min-vl-to-discord: 3
+  send-on-punishment: true
+  send-on-antibot-wave: true
+
+antibot:
+  enabled: true
+  manual-lockdown: true
+  max-joins-per-second: 6
+  lockdown-duration-sec: 45
+  max-accounts-per-ip: 3
+  require-server-list-ping: true
+  require-movement-to-chat: true
+  block-suspicious-names: true
+  alert-staff: true
+
+checks:
+  killaura:
+    enabled: true
+    threshold: 105
+    max-vl: 6
+    punishment: KICK
+    cancel-event: true
+  reach:
+    enabled: true
+    threshold: 3.4
+    max-vl: 5
+    punishment: KICK
+    cancel-event: true
+  autoclicker:
+    enabled: true
+    threshold: 18
+    max-vl: 7
+    punishment: SETBACK
+    cancel-event: true
+  fly:
+    enabled: true
+    threshold: 1.4
+    max-vl: 6
+    punishment: TEMPBAN
+    cancel-event: true
+  speed:
+    enabled: true
+    threshold: 1.18
+    max-vl: 8
+    punishment: SETBACK
+    cancel-event: true
+  antikb:
+    enabled: true
+    threshold: 65
+    max-vl: 6
+    punishment: KICK
+    cancel-event: false
+  timer:
+    enabled: true
+    threshold: 24
+    max-vl: 6
+    punishment: KICK
+    cancel-event: true
+  scaffold:
+    enabled: true
+    threshold: 12
+    max-vl: 5
+    punishment: SETBACK
+    cancel-event: true

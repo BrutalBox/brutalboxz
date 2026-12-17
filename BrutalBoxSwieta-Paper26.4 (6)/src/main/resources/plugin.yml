@@ -1,0 +1,37 @@
+name: BrutalBoxSwieta
+version: 1.0.0
+main: pl.brutalbox.swieta.BrutalBoxSwietaPlugin
+api-version: '26.4'
+author: BrutalBox
+softdepend: [Vault]
+description: Swiateczne sety w stylu RapY, sklep /sklep oraz Anti-Cheat + Anti-Bot BrutalGuard z panelem /ac i alertami dla administracji.
+commands:
+  sklep:
+    description: Otwiera sklep PvP BrutalBox
+    aliases: [shop, pvp]
+  sety:
+    description: Otwiera GUI 12 swiatecznych setow BrutalBox
+    aliases: [swietasety, zestawy]
+  set:
+    description: Nadaje wybrany set swiateczny (Styl RapY)
+    permission: brutalbox.admin
+  afisz:
+    description: Wyswietla afisz eventowy BrutalBox na czacie
+  ac:
+    description: Otwiera panel sterowania Anti-Cheat & Anti-Bot oraz zarzadza alertami
+    aliases: [anticheat, guard, panel]
+    permission: brutalbox.staff
+  antibot:
+    description: Zarzadza ochrona Anti-Bot i trybem blokady na IceHost
+    aliases: [ab, boty]
+    permission: brutalbox.staff
+permissions:
+  brutalbox.admin:
+    description: Pozwala nadawac sety i unikaty na serwerze BrutalBox
+    default: op
+  brutalbox.staff:
+    description: Dostep do panelu /ac, /antibot oraz alertow cheatow na czacie
+    default: op
+  brutalbox.ac.bypass:
+    description: Pomija sprawdzanie Anti-Cheat (np. dla administracji)
+    default: op
